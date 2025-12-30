@@ -1,0 +1,267 @@
+#EXTM3U
+
+########################
+# 📺 GLOBO • FHD
+########################
+
+#EXTINF:-1 group-title="Globo FHD",Globo FHD
+http://167.17.64.99:16006/
+
+#EXTINF:-1 group-title="Globo FHD",Globo FHD (Opção 2)
+http://167.17.64.99:16004/
+
+#EXTINF:-1 group-title="Globo FHD",Globo Minas FHD
+http://167.17.64.99:14019/
+
+
+########################
+# 📡 GLOBO • HD / REGIONAIS
+########################
+
+#EXTINF:-1 group-title="Globo HD",Globo RJ 2
+http://167.17.64.99:16011/
+
+#EXTINF:-1 group-title="Globo HD",Globo RJ 2 (Opção 2)
+http://167.17.64.99:16012/
+
+#EXTINF:-1 group-title="Globo HD",Globo Nordeste 2
+http://167.17.64.99:14023/
+
+
+########################
+# ⭐ GLOBO • ESPECIAIS / INFANTIL
+########################
+
+#EXTINF:-1 group-title="Globo Especiais",Globo 100 Anos
+http://167.17.64.99:14125/
+
+#EXTINF:-1 group-title="Globo Infantil",Globinho
+http://167.17.64.99:14126/
+
+
+########################
+# 📡 CANAIS ABERTOS
+########################
+
+#EXTINF:-1 group-title="Abertos",Band FHD
+http://167.17.64.99:14025/
+
+#EXTINF:-1 group-title="Abertos",TV Cultura
+http://167.17.64.99:14030/
+
+#EXTINF:-1 group-title="Abertos",Show da Fé
+http://167.17.64.99:14029/
+
+
+########################
+# 📰 NOTÍCIAS
+########################
+
+#EXTINF:-1 group-title="Notícias",Band News
+http://167.17.64.99:14110/
+
+#EXTINF:-1 group-title="Notícias",Record News
+http://167.17.64.99:14116/
+
+#EXTINF:-1 group-title="Notícias",JP News
+http://167.17.64.99:16389/
+
+
+########################
+# ⚽ ESPORTES
+########################
+
+#EXTINF:-1 group-title="Esportes",SporTV
+http://167.17.64.99:14040/
+
+#EXTINF:-1 group-title="Esportes",SporTV 2
+http://167.17.64.99:14041/
+
+#EXTINF:-1 group-title="Esportes",SporTV 3
+http://167.17.64.99:14042/
+
+#EXTINF:-1 group-title="Esportes",ESPN 6
+http://167.17.64.99:14049/
+
+#EXTINF:-1 group-title="Esportes",BandSports
+http://167.17.64.99:14051/
+
+#EXTINF:-1 group-title="Esportes",Combate
+http://167.17.64.99:14052/
+
+
+########################
+# ⚽ PREMIERE (NUMERADO)
+########################
+
+#EXTINF:-1 group-title="Premiere",Premiere 1
+http://167.17.64.99:14061/
+
+#EXTINF:-1 group-title="Premiere",Premiere 2
+http://167.17.64.99:14062/
+
+#EXTINF:-1 group-title="Premiere",Premiere 3
+http://167.17.64.99:14063/
+
+#EXTINF:-1 group-title="Premiere",Premiere 4
+http://167.17.64.99:14065/
+
+#EXTINF:-1 group-title="Premiere",Premiere 5
+http://167.17.64.99:14067/
+
+#EXTINF:-1 group-title="Premiere",Premiere 6
+http://167.17.64.99:16567/
+
+#EXTINF:-1 group-title="Premiere",Premiere 7
+http://167.17.64.99:16568/
+
+
+########################
+# 🎬 FILMES
+########################
+
+#EXTINF:-1 group-title="Filmes",Telecine Action
+http://167.17.64.99:14094/
+
+#EXTINF:-1 group-title="Filmes",Telecine Cult
+http://167.17.64.99:14095/
+
+#EXTINF:-1 group-title="Filmes",Telecine Fun
+http://167.17.64.99:14096/
+
+#EXTINF:-1 group-title="Filmes",Telecine Pipoca
+http://167.17.64.99:14097/
+
+#EXTINF:-1 group-title="Filmes",Telecine Premium
+http://167.17.64.99:14098/
+
+#EXTINF:-1 group-title="Filmes",HBO
+http://167.17.64.99:14100/
+
+#EXTINF:-1 group-title="Filmes",HBO 2
+http://167.17.64.99:14101/
+
+#EXTINF:-1 group-title="Filmes",HBO Family
+http://167.17.64.99:14102/
+
+#EXTINF:-1 group-title="Filmes",HBO Mundi
+http://167.17.64.99:14103/
+
+#EXTINF:-1 group-title="Filmes",HBO Plus
+http://167.17.64.99:14104/
+
+#EXTINF:-1 group-title="Filmes",HBO Pop
+http://167.17.64.99:14105/
+
+#EXTINF:-1 group-title="Filmes",HBO Signature
+http://167.17.64.99:14106/
+
+#EXTINF:-1 group-title="Filmes",HBO Xtreme
+http://167.17.64.99:14107/
+
+#EXTINF:-1 group-title="Filmes",Megapix
+http://167.17.64.99:14075/
+
+#EXTINF:-1 group-title="Filmes",Space
+http://167.17.64.99:14078/
+
+#EXTINF:-1 group-title="Filmes",Studio Universal
+http://167.17.64.99:14079/
+
+#EXTINF:-1 group-title="Filmes",TCM
+http://167.17.64.99:14080/
+
+#EXTINF:-1 group-title="Filmes",Canal Brasil
+http://167.17.64.99:14151/
+
+
+########################
+# 📺 SÉRIES
+########################
+
+#EXTINF:-1 group-title="Séries",Sony Channel
+http://167.17.64.99:14072/
+
+#EXTINF:-1 group-title="Séries",AXN
+http://167.17.64.99:14071/
+
+#EXTINF:-1 group-title="Séries",Universal TV
+http://167.17.64.99:14084/
+
+#EXTINF:-1 group-title="Séries",USA Network
+http://167.17.64.99:14090/
+
+#EXTINF:-1 group-title="Séries",Warner Bros TV
+http://167.17.64.99:14091/
+
+#EXTINF:-1 group-title="Séries",Lifetime
+http://167.17.64.99:14162/
+
+#EXTINF:-1 group-title="Séries",TNT Séries
+http://167.17.64.99:14083/
+
+
+########################
+# 👶 INFANTIL
+########################
+
+#EXTINF:-1 group-title="Infantil",Nickelodeon
+http://167.17.64.99:14120/
+
+#EXTINF:-1 group-title="Infantil",Cartoonito
+http://167.17.64.99:14122/
+
+#EXTINF:-1 group-title="Infantil",Discovery Kids
+http://167.17.64.99:14123/
+
+#EXTINF:-1 group-title="Infantil",Tooncast
+http://167.17.64.99:14129/
+
+
+########################
+# 📚 DOCUMENTÁRIOS
+########################
+
+#EXTINF:-1 group-title="Documentários",Animal Planet
+http://167.17.64.99:14135/
+
+#EXTINF:-1 group-title="Documentários",Discovery Channel
+http://167.17.64.99:14136/
+
+#EXTINF:-1 group-title="Documentários",Discovery Turbo
+http://167.17.64.99:14139/
+
+#EXTINF:-1 group-title="Documentários",Discovery World
+http://167.17.64.99:14140/
+
+#EXTINF:-1 group-title="Documentários",History Channel
+http://167.17.64.99:14141/
+
+#EXTINF:-1 group-title="Documentários",History 2
+http://167.17.64.99:14142/
+
+#EXTINF:-1 group-title="Documentários",Discovery ID
+http://167.17.64.99:14143/
+
+
+########################
+# 🎭 VARIEDADES / CULTURA
+########################
+
+#EXTINF:-1 group-title="Cultura",Arte 1
+http://167.17.64.99:14150/
+
+#EXTINF:-1 group-title="Variedades",WooHoo
+http://167.17.64.99:14177/
+
+#EXTINF:-1 group-title="Variedades",Multishow
+http://167.17.64.99:14184/
+
+#EXTINF:-1 group-title="Variedades",HGTV
+http://167.17.64.99:14161/
+
+#EXTINF:-1 group-title="Culinária",Food Network
+http://167.17.64.99:14158/
+
+#EXTINF:-1 group-title="Variedades",Fish TV
+http://167.17.64.99:14157/
